@@ -1,118 +1,196 @@
-# 👋 Hi, I'm BlackWaveCode
+👋 Hello, World! I'm BlackWaveCode
+
+<p align="center">   <img src="BlackWaveCode Neon Title Reveal.gif" width="100%" alt="BlackWaveCode"/> </p>
+
+<h3 align="center">   TECHNOLOGY • CREATIVITY • INNOVATION </h3>
+
+<p align="center">   <b>Building ideas. Exploring possibilities. Creating the future.</b> </p>
+
+<p align="center">   <a href="https://github.com/blackwavecode-dev">     <img src="https://img.shields.io/badge/GitHub-BlackWaveCode-181717?style=for-the-badge&logo=github"/>   </a>   <img src="https://img.shields.io/badge/Status-Always%20Learning-0099FF?style=for-the-badge"/>   <img src="https://img.shields.io/badge/Passion-Technology-blueviolet?style=for-the-badge"/> </p>
+
+🧑‍💻 Who Am I?
+
+I'm BlackWaveCode, a technology enthusiast, student, aspiring software engineer, and AI explorer.
+
+I'm interested in understanding how technology works and using that knowledge to create useful digital solutions.
+
+I don't just want to use technology. I want to understand it, build it, improve it, and explore what's possible.
+
+💻 Exploring software development and engineering.
+
+🧠 Experimenting with Artificial Intelligence.
+
+🌐 Building websites and digital platforms.
+
+⚙️ Exploring automation and intelligent systems.
+
+🖥️ Interested in desktop applications and operating systems.
+
+☁️ Learning about cloud computing and infrastructure.
+
+🎨 Exploring modern interfaces and user experiences.
+
+🚀 Turning creative ideas into working projects.
+
+🚀 What I'm Building
+
+I enjoy working on different ideas across software, AI, business technology, and digital platforms.
+
+🧠 Lexiluna Superintelligence (SI)
+
+An experimental personal AI development project.
+
+Exploring:
+
+Intelligent language processing.
+
+AI architecture.
+
+Language models.
+
+Personal AI systems.
+
+Building AI capabilities from the ground up.
+
+🏢 Realink Business Manager
+
+A business management software project for Realink Computer Technology.
+
+Exploring:
+
+Point of Sale (POS).
+
+Inventory management.
+
+Financial reporting.
+
+Offline-first architecture.
+
+Database synchronisation.
+
+Business automation.
+
+🌐 VACC Digital Ecosystem
+
+Exploring digital platforms and technology solutions for VACC.
+
+Projects include:
+
+Church websites.
+
+VACC Connect.
+
+Digital media solutions.
+
+Church communication platforms.
+
+Media and broadcast software.
+
+🌊 BlackWaveCode
+
+My personal technology and development brand.
+
+A place for experimentation, software projects, creativity, and exploring new technological possibilities.
+
+🛠️ My Technology Stack
 
 <p align="center">
-  <img
-    src="BlackWaveCode Neon Title Reveal.gif"
-    width="100%"
-    height="220"
-    alt="BlackWaveCode Animated Banner"
-  />
+  <img src="https://skillicons.dev/icons?i=python,js,ts,html,css,react,nodejs,express,vite,firebase,postgres,git,github,vscode,figma&perline=5" alt="Technology Stack"/>
 </p>
 
-<h3 align="center">
-&#x20; 🚀 Developer • Tech Enthusiast • AI Explorer • Innovator
-</h3>
+Technologies I'm Exploring
+
+Area
+
+Interests
+
+Programming
+
+Python, JavaScript, TypeScript
+
+Frontend
+
+React, HTML, CSS
+
+Backend
+
+Node.js, Express
+
+Database
+
+Firebase, PostgreSQL
+
+AI
+
+Artificial Intelligence, language models
+
+Tools
+
+Git, GitHub, VS Code
+
+Infrastructure
+
+Cloud services, offline systems
+
+Design
+
+UI/UX and digital experiences
+
+📊 GitHub Statistics
 
 <p align="center">
-&#x20; <a href="[https://github.com/blackwavecode-dev](https://github.com/blackwavecode-dev)">
-&#x20;   <img src="[https://img.shields.io/badge/GitHub-BlackWaveCode-181717?style=for-the-badge&logo=github](https://img.shields.io/badge/GitHub-BlackWaveCode-181717?style=for-the-badge\&logo=github)" />
-&#x20; </a>
-&#x20; <img src="[https://img.shields.io/badge/Focus-Software%20Development-0099FF?style=for-the-badge](https://img.shields.io/badge/Focus-Software%20Development-0099FF?style=for-the-badge)" />
-&#x20; <img src="[https://img.shields.io/badge/Passion-Artificial%20Intelligence-blueviolet?style=for-the-badge](https://img.shields.io/badge/Passion-Artificial%20Intelligence-blueviolet?style=for-the-badge)" />
+  <img height="180" src="https://github-readme-stats.vercel.app/api?username=blackwavecode-dev&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" alt="GitHub Statistics"/>
+  <img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=blackwavecode-dev&layout=compact&theme=tokyonight&hide_border=true" alt="Most Used Languages"/>
 </p>
 
----
-
-## 👨‍💻 About Me
-
-I'm a technology enthusiast passionate about building innovative digital solutions and exploring the possibilities of modern software development.
-
-I enjoy transforming ideas into functional products, experimenting with new technologies, and continuously improving my development skills.
-
-- 🔭 Building software, web applications, and AI-powered projects.
-- 🌱 Exploring Python, JavaScript, TypeScript, and software engineering.
-- 🤖 Interested in Artificial Intelligence and Machine Learning.
-- 💻 Exploring desktop applications, cloud technology, and automation.
-- 🎨 Interested in modern UI/UX and digital experiences.
-- 🏗️ Developing projects under the BlackWaveCode brand.
-- 🎯 Working towards becoming a professional software engineer.
-
----
-
-## 🚀 Featured Projects
-
-Some of the projects I'm exploring and developing:
-
-### 🧠 Lexiluna Superintelligence (SI)
-
-An experimental personal AI project exploring intelligent systems, language processing, and AI development.
-
-### 🏢 Realink Business Manager
-
-A business management application exploring POS, inventory, financial reporting, and offline-first technology.
-
-### 🌐 VACC Digital Projects
-
-Modern digital platforms, websites, and applications focused on communication and media.
-
-### 💻 BlackWaveCode
-
-My personal development brand focused on software engineering, technology, creativity, and innovation.
-
-> Explore my repositories to see my development journey and projects.
-
----
-
-## 🛠️ Technology Stack
+🔥 My Contribution Activity
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=python,js,ts,html,css,react,nodejs,express,vite,firebase,postgres,git,github,vscode,figma&perline=5" alt="BlackWaveCode Technology Stack" />
+  <img width="90%" src="https://github-readme-streak-stats.herokuapp.com/?user=blackwavecode-dev&theme=tokyonight&hide_border=true" alt="GitHub Streak"/>
 </p>
-
-**Areas of Interest**
-
-- Artificial Intelligence & Machine Learning
-- Full-Stack Web Development
-- Desktop Application Development
-- Software Architecture
-- Cloud Computing
-- Automation & Digital Solutions
-
----
-## 📊 GitHub Statistics
-
-\<p align="center">   \<img     height="180"     src="[https://github-readme-stats.vercel.app/api?username=blackwavecode-dev&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github&include_all_commits=true](https://github-readme-stats.vercel.app/api?username=blackwavecode-dev\&show_icons=true\&theme=tokyonight\&hide_border=true\&rank_icon=github\&include_all_commits=true)"     alt="BlackWaveCode GitHub Statistics"   />   \<img     height="180"     src="[https://github-readme-stats.vercel.app/api/top-langs/?username=blackwavecode-dev&layout=compact&theme=tokyonight&hide_border=true&langs_count=8](https://github-readme-stats.vercel.app/api/top-langs/?username=blackwavecode-dev\&layout=compact\&theme=tokyonight\&hide_border=true\&langs_count=8)"     alt="BlackWaveCode Most Used Languages"   /> \</p>
-
----
-
-## 🔥 Contribution Activity
-
-\<p align="center">   \<img     width="90%"     src="[https://github-readme-streak-stats.herokuapp.com/?user=blackwavecode-dev&theme=tokyonight&hide_border=true](https://github-readme-streak-stats.herokuapp.com/?user=blackwavecode-dev\&theme=tokyonight\&hide_border=true)"     alt="BlackWaveCode Contribution Streak"   /> \</p>
-
-\<p align="center">   \<img     width="100%"     src="[https://github-readme-activity-graph.vercel.app/graph?username=blackwavecode-dev&theme=tokyo-night&hide_border=true&area=true](https://github-readme-activity-graph.vercel.app/graph?username=blackwavecode-dev\&theme=tokyo-night\&hide_border=true\&area=true)"     alt="BlackWaveCode Contribution Activity Graph"   /> \</p>
-
----
-
-\<p align="center">   \<b>BUILD. INNOVATE. CREATE.\</b>   \<br/>   Turning ideas into technology. \</p>
-## 🎯 My Development Goals
-
-- Build reliable and useful software.
-- Develop intelligent AI-powered applications.
-- Improve my programming and problem-solving skills.
-- Contribute to open-source projects.
-- Build products that solve real-world problems.
-- Keep learning and exploring emerging technologies.
-
----
-
-## 🤝 Connect With Me
 
 <p align="center">
-&#x20; <a href="[https://github.com/blackwavecode-dev](https://github.com/blackwavecode-dev)">
-&#x20;   <img src="[https://img.shields.io/badge/GitHub-Follow%20Me-181717?style=for-the-badge&logo=github](https://img.shields.io/badge/GitHub-Follow%20Me-181717?style=for-the-badge\&logo=github)"/>
-&#x20; </a>
+  <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=blackwavecode-dev&theme=tokyo-night&hide_border=true&area=true" alt="Contribution Graph"/>
 </p>
 
-<p align="center">   <b>BUILD. INNOVATE. CREATE.</b>   <br/>   <i>Turning ideas into technology.</i> </p>
+🎯 My Mission
 
-<p align="center">   ⭐ Thanks for visiting my GitHub profile! \</p>
+My goal is to grow into a software engineer and technology innovator capable of designing and developing meaningful products.
+
+I'm working towards:
+
+Building intelligent software.
+
+Exploring AI and machine learning.
+
+Developing reliable applications.
+
+Understanding software architecture.
+
+Creating useful technology for real-world problems.
+
+Exploring open-source development.
+
+Continuously improving my technical knowledge.
+
+💡 My Philosophy
+
+Don't just follow technology. Understand it. Build it. Improve it.
+
+I believe innovation begins with curiosity, grows through learning, and becomes reality through building.
+
+🤝 Connect With Me
+
+<p align="center">
+  <a href="https://github.com/blackwavecode-dev">
+    <img src="https://img.shields.io/badge/GitHub-BlackWaveCode-181717?style=for-the-badge&logo=github"/>
+  </a>
+</p>
+
+<p align="center">
+  <b>BLACKWAVECODE</b>
+  <br/>
+  <i>Build. Innovate. Create.</i>
+  <br/><br/>
+  ⭐ Thanks for visiting my GitHub profile!
+</p>
