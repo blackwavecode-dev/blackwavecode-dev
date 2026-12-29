@@ -2,7 +2,7 @@
 
 <p align="center">
   <img
-    src="./assets/blackwavecode-banner.gif"
+    src="./assets/BlackWaveCode Neon Title Reveal.gif"
     width="100%"
     alt="BlackWaveCode Animated Banner"
   />
