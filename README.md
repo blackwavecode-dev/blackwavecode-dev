@@ -36,56 +36,6 @@ I don't just want to use technology. I want to understand it, build it, improve 
 
 I enjoy working on different ideas across software, AI, business technology, and digital platforms.
 
-🧠 Lexiluna Superintelligence (SI)
-
-An experimental personal AI development project.
-
-Exploring:
-
-Intelligent language processing.
-
-AI architecture.
-
-Language models.
-
-Personal AI systems.
-
-Building AI capabilities from the ground up.
-
-🏢 Realink Business Manager
-
-A business management software project for Realink Computer Technology.
-
-Exploring:
-
-Point of Sale (POS).
-
-Inventory management.
-
-Financial reporting.
-
-Offline-first architecture.
-
-Database synchronisation.
-
-Business automation.
-
-🌐 VACC Digital Ecosystem
-
-Exploring digital platforms and technology solutions for VACC.
-
-Projects include:
-
-Church websites.
-
-VACC Connect.
-
-Digital media solutions.
-
-Church communication platforms.
-
-Media and broadcast software.
-
 🌊 BlackWaveCode
 
 My personal technology and development brand.
