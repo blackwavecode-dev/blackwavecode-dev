@@ -136,13 +136,6 @@ Design
 
 UI/UX and digital experiences
 
-📊 GitHub Statistics
-
-<p align="center">
-  <img height="180" src="https://github-readme-stats.vercel.app/api?username=blackwavecode-dev&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" alt="GitHub Statistics"/>
-  <img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=blackwavecode-dev&layout=compact&theme=tokyonight&hide_border=true" alt="Most Used Languages"/>
-</p>
-
 🔥 My Contribution Activity
 
 <p align="center">
